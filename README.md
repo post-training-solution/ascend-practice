@@ -10,6 +10,9 @@ skills/ascend-mfu/                    训练 MFU / TFLOPS-per-card 计算 SKILL
   SKILL.md                            口径、输入来源、流程、输出格式
   scripts/flops.py                    FLOPs 计算脚本（读 HF config.json）
   references/                         GDN 推导、与其他实现的差异、峰值参考
+skills/megamoe-integration/           MegaMoE 融合专家接入 SKILL
+skills/moonep-integration/            MoonEP 动态专家副本接入 SKILL
+skills/packed-balance-integration/    Packed Balance 微批负载均衡接入 SKILL
 docs/                                 各场景实践文档
 ```
 
@@ -28,6 +31,11 @@ docs/                                 各场景实践文档
 | --- | --- |
 | [ascend-practice-doc](skills/ascend-practice-doc/SKILL.md) | 按统一模版编写或重编排昇腾训练实践文档 |
 | [ascend-mfu](skills/ascend-mfu/SKILL.md) | 按统一口径计算训练 MFU 与 TFLOPS/卡；独立使用，不依赖文档模版 |
+| [megamoe-integration](skills/megamoe-integration/SKILL.md) | 迁移 MegaMoE 融合专家计算，核对路由、权重布局和前反向精度 |
+| [moonep-integration](skills/moonep-integration/SKILL.md) | 迁移 MoonEP 动态专家副本，核对负载分配、权重预取和梯度归还 |
+| [packed-balance-integration](skills/packed-balance-integration/SKILL.md) | 按更新窗口重排完整微批，核对样本守恒、负载变化和断点恢复 |
+
+三个特性接入 SKILL 可独立使用。每个目录的 `references/sources.md` 列出公开源码、固定提交和测试入口。离线示例用于核对接入逻辑，实际精度与性能需在目标框架上验证。
 
 ascend-mfu 的口径是：模型 FLOPs（前向 ×1 + 反向 ×2），不计重计算，只算有效 token，LLM 注意力按 causal 减半，不计 embedding，GDN 按递推理论量计算。没有峰值时只输出 TFLOPS/卡。脚本可以单独运行：
 

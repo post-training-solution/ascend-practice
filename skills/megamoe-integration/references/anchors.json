@@ -1,0 +1,75 @@
+{
+  "feature": "MegaMoE",
+  "goal": "识别原有路由和专家计算边界，只替换目标融合实现实际覆盖的操作。",
+  "roles": [
+    {
+      "role": "配置",
+      "action": "核对现有功能选择机制以及构造时机。",
+      "terms": [
+        "config",
+        "option",
+        "setup",
+        "register",
+        "factory"
+      ]
+    },
+    {
+      "role": "路由",
+      "action": "追踪专家选择、路由权重和有效项。",
+      "terms": [
+        "route",
+        "router",
+        "gate",
+        "select",
+        "topk"
+      ]
+    },
+    {
+      "role": "分发",
+      "action": "核对分发由谁负责，避免重复通信。",
+      "terms": [
+        "dispatch",
+        "permute",
+        "scatter",
+        "exchange"
+      ]
+    },
+    {
+      "role": "专家计算",
+      "action": "核实专家参数何时可用以及权重归属。",
+      "terms": [
+        "expert",
+        "mlp",
+        "feedforward",
+        "ffn",
+        "weight"
+      ]
+    },
+    {
+      "role": "融合执行",
+      "action": "对比目标实现与原路径覆盖区间，确认形状和权重约定。",
+      "terms": [
+        "fuse",
+        "grouped",
+        "kernel",
+        "execute"
+      ]
+    },
+    {
+      "role": "合并",
+      "action": "核对路由加权、顺序恢复、共享分支和附加输出。",
+      "terms": [
+        "combine",
+        "merge",
+        "unpermute",
+        "shared",
+        "aggregate"
+      ]
+    }
+  ],
+  "checks": [
+    "原参数和共享分支保持一致，融合覆盖的区间仅执行一次。",
+    "检查空输入、零概率选中项、形状、输出和反向梯度。",
+    "检查参数更新和恢复，在可比条件下测性能。"
+  ]
+}

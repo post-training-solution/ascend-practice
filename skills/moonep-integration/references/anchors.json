@@ -1,0 +1,74 @@
+{
+  "feature": "MoonEP",
+  "goal": "识别动态专家副本的调度、权重交付和反向归还位置。",
+  "roles": [
+    {
+      "role": "配置",
+      "action": "确认配置、能力选择和资源建立。",
+      "terms": [
+        "config",
+        "option",
+        "setup",
+        "register",
+        "factory"
+      ]
+    },
+    {
+      "role": "路由",
+      "action": "追踪原始选择和并行组的真实语义。",
+      "terms": [
+        "route",
+        "gate",
+        "select",
+        "dispatch"
+      ]
+    },
+    {
+      "role": "负载",
+      "action": "确认负载统计、参与者及容量约束。",
+      "terms": [
+        "load",
+        "count",
+        "gather",
+        "histogram",
+        "capacity"
+      ]
+    },
+    {
+      "role": "副本调度",
+      "action": "确认动态副本映射、空间与计划归属。",
+      "terms": [
+        "allocate",
+        "replica",
+        "plan",
+        "placement",
+        "assign"
+      ]
+    },
+    {
+      "role": "权重交付",
+      "action": "核对真实权重的读取时机、预取和释放。",
+      "terms": [
+        "weight",
+        "fetch",
+        "transfer",
+        "copy"
+      ]
+    },
+    {
+      "role": "梯度归还",
+      "action": "检查反向使用同一计划且梯度只归还一次。",
+      "terms": [
+        "backward",
+        "grad",
+        "reduce",
+        "return"
+      ]
+    }
+  ],
+  "checks": [
+    "均衡与热点输入分别检验，记录真实搬运量。",
+    "验证权重归属、有效路由、重算以及空参与者。",
+    "对照两步更新，覆盖漏还或重复归还副本梯度。"
+  ]
+}

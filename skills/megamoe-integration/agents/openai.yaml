@@ -1,0 +1,4 @@
+interface:
+  display_name: "MegaMoE 融合专家接入"
+  short_description: "参考 TorchTurbo 与 HyperMulticore 公开实现接入融合专家，验证精度和调用次数"
+  default_prompt: "使用 $megamoe-integration 先查公开源码及测试，再对照目标框架迁移 MegaMoE，核对融合边界、当步权重和梯度。"

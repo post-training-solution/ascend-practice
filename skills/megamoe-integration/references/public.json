@@ -1,0 +1,11 @@
+{
+  "https://github.com/zongshuai1/TorchTurbo/blob/c0192d3fb147d4e3616e6b371085a69fc296dcdc/src/torchturbo/engine/config.py": "596e66157fc3877a0f0b41ab6c0f1a041d19944ac4923c40c3e117d56f3802fa",
+  "https://github.com/zongshuai1/TorchTurbo/blob/c0192d3fb147d4e3616e6b371085a69fc296dcdc/src/torchturbo/models/modules/moe/moe_layer.py": "21f57cb2d69502513cc82607bf356160dc70350aca66c8a7bba21f02ecc4f905",
+  "https://github.com/zongshuai1/TorchTurbo/blob/c0192d3fb147d4e3616e6b371085a69fc296dcdc/src/torchturbo/models/modules/moe/experts.py": "ecf729ef393a98dd09ee835b16b9c596c440a76fc0ab0b90aeb86a7b1aa67816",
+  "https://github.com/zongshuai1/TorchTurbo/blob/c0192d3fb147d4e3616e6b371085a69fc296dcdc/src/torchturbo/ops/providers/npu/mega_moe.py": "62e7215cf00eb886942c03818707f555858c607202269a19f283b7674e1f4727",
+  "https://github.com/mindspore-ai/hyper-multicore/blob/2ebbd58db1bdfc57012664342e118b24ad0ea082/hyper_multicore/modules/mega_moe/module.py": "a90ab58b2d8bb05830a9759dcd848b9c5f9db7855328034bca69ffcb041cd155",
+  "https://github.com/zongshuai1/TorchTurbo/blob/c0192d3fb147d4e3616e6b371085a69fc296dcdc/docs/runs/README_NPU.md": "a4a7ed4028271d3a1655084c875b0356cd95c7482140f3c81bf3ed2f36a84968",
+  "https://github.com/zongshuai1/TorchTurbo/blob/c0192d3fb147d4e3616e6b371085a69fc296dcdc/tests/ops/test_mega_moe_dispatch.py": "308ac729f064e84bbeccc17d0f39291aebf0763579581e17733255e1c13e7879",
+  "https://github.com/zongshuai1/TorchTurbo/blob/c0192d3fb147d4e3616e6b371085a69fc296dcdc/tests/models/test_mega_moe_distributed.py": "962a14fc458925671b0c6d2dc0c243e880f94b7f8db439dd6b6a0501dac903ca",
+  "https://github.com/zongshuai1/TorchTurbo/blob/e694c629ed5dc16c409031189ca33da3a383d970/src/torchturbo/optimizations/mega_moe/backend.py": "339922f50a434b19ada69ec8a6e47cd26de43ed2ea9315120c35dbc8f9814537"
+}

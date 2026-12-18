@@ -1,0 +1,4 @@
+interface:
+  display_name: "MoonEP 动态专家副本接入"
+  short_description: "参考 MoonshotAI 与 TorchTurbo 公开实现迁移专家副本，核对梯度归还"
+  default_prompt: "使用 $moonep-integration 先查公开源码及测试，再对照目标框架迁移 MoonEP，按目标后端验证路由、权重和梯度归还。"

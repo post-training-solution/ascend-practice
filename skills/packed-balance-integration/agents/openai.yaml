@@ -1,0 +1,4 @@
+interface:
+  display_name: "Packed Balance 负载均衡接入"
+  short_description: "参考 TorchTurbo 公开采样器接入完整微批重排，验证更新窗口和恢复顺序"
+  default_prompt: "使用 $packed-balance-integration 先查公开源码及测试，再对照目标框架迁移 Packed Balance，验证样本守恒和负载变化。"

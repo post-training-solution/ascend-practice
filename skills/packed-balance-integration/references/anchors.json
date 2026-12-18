@@ -1,0 +1,74 @@
+{
+  "feature": "Packed Balance",
+  "goal": "按实际样本代价在同一次更新内重排完整微批，保留原分组和尾块。",
+  "roles": [
+    {
+      "role": "配置",
+      "action": "核实已有选择机制和实际启用条件。",
+      "terms": [
+        "config",
+        "option",
+        "setup",
+        "register"
+      ]
+    },
+    {
+      "role": "样本元数据",
+      "action": "找到能反映计算量的元数据，检查有效段与填充。",
+      "terms": [
+        "segment",
+        "length",
+        "cost",
+        "score",
+        "pack"
+      ]
+    },
+    {
+      "role": "更新窗口",
+      "action": "确定一次参数更新包含的完整微批。",
+      "terms": [
+        "accumulation",
+        "microbatch",
+        "update",
+        "window"
+      ]
+    },
+    {
+      "role": "逻辑分片",
+      "action": "确认数据分片和共享样本的参与者。",
+      "terms": [
+        "shard",
+        "sampler",
+        "partition",
+        "split",
+        "stream"
+      ]
+    },
+    {
+      "role": "负载重排",
+      "action": "确定重排时机及不完整窗口处理。",
+      "terms": [
+        "balance",
+        "reorder",
+        "schedule",
+        "batch"
+      ]
+    },
+    {
+      "role": "交付",
+      "action": "检查最终数据入口有无二次分片并确认恢复语义。",
+      "terms": [
+        "loader",
+        "iterator",
+        "iterate",
+        "collate",
+        "resume"
+      ]
+    }
+  ],
+  "checks": [
+    "对比更新窗口内的样本、多重集和微批组合，尾块不变。",
+    "核实同组顺序、跨轮可复现性和中断恢复。",
+    "分别报告负载估值与实际耗时。"
+  ]
+}

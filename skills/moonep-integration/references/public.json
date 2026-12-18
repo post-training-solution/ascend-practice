@@ -1,0 +1,17 @@
+{
+  "https://github.com/MoonshotAI/MoonEP/blob/d86fda40329de4002e0cade6817df7b4b5512ee5/moonep/api.py": "aa6d211477b55ef12106bce886805d857c9170e7f80cea7cb32470f5ec89c173",
+  "https://github.com/MoonshotAI/MoonEP/blob/d86fda40329de4002e0cade6817df7b4b5512ee5/tests/test_e2e.py": "c578bca7282572e65b676f750dcb1d0e7d367e4823102dc3a03a5a26dc2f90d5",
+  "https://github.com/MoonshotAI/MoonEP/blob/d86fda40329de4002e0cade6817df7b4b5512ee5/tests/test_grad_reduce.py": "007218b90bef73b9623d8b2433c39aba619405bb32d15f7e116706054e73b1e9",
+  "https://github.com/inclusionAI/TorchTurbo/blob/7332826ac68d9be872803487bb505c6c69b30094/src/torchturbo/engine/config.py": "a6def5fd79d361abeb63a076f04c5ca3bc661a7550c66e7c057cbd8deea540d8",
+  "https://github.com/inclusionAI/TorchTurbo/blob/7332826ac68d9be872803487bb505c6c69b30094/src/torchturbo/models/modules/moe/moe_layer.py": "44928ab7f767e195e03f1c4c9ad7dd3c7bbfeef885761fded8b935556bd8c096",
+  "https://github.com/inclusionAI/TorchTurbo/blob/7332826ac68d9be872803487bb505c6c69b30094/src/torchturbo/models/modules/moe/token_dispatcher.py": "be40f7635bf7a93a584b40cc365e178a5c28f4d06a8bda77260ce93c898d17ab",
+  "https://github.com/inclusionAI/TorchTurbo/blob/7332826ac68d9be872803487bb505c6c69b30094/src/torchturbo/models/modules/moe/virtual_expert_load_balancer.py": "b6bbf8d52cbe8cfba227af33b3999f2c53d00ac5d904f93d3ed08dfe7a931dfb",
+  "https://github.com/inclusionAI/TorchTurbo/blob/7332826ac68d9be872803487bb505c6c69b30094/src/torchturbo/ops/providers/npu/plan_virtual_expert_routes.py": "bc5d07a1509ccc7836ceb637d424ef55b2efae4523f7d2f3e32a4fbe14026b70",
+  "https://github.com/inclusionAI/TorchTurbo/blob/7332826ac68d9be872803487bb505c6c69b30094/src/torchturbo/ops/providers/npu/virtual_expert_weight_exchange.py": "bca0cc8476c2dd7c0e7db5051d119c1f991df4c9dcedefbb8b23dbbc9c6eedcb",
+  "https://github.com/inclusionAI/TorchTurbo/blob/7332826ac68d9be872803487bb505c6c69b30094/src/torchturbo/ops/providers/npu/virtual_expert_grad_reduce.py": "1b40512cb73f2c181eaba7321337fc90f7c150be6360d7898a4c212210ebaf29",
+  "https://github.com/NVIDIA/Megatron-LM/blob/928ce7ce256b734f00f1c81ddd3a8958d6b61ebf/megatron/core/transformer/moe/virtual_expert_load_balancer.py": "d4ea965c28c26e37386a76a1c1453386abef2e1dab8bbb4947594fc7be67dd91",
+  "https://github.com/inclusionAI/TorchTurbo/blob/7332826ac68d9be872803487bb505c6c69b30094/tests/models/moonep_training_reference.py": "38c13301934cb05fb40fe592bd31201567cd5da4e977f79591f845ed872d8ec4",
+  "https://github.com/inclusionAI/TorchTurbo/blob/7332826ac68d9be872803487bb505c6c69b30094/tests/models/test_moonep_distributed_training_npu.py": "6bfcaddfbb11213ae96c27ba60dabca5054aa400c42d9fc9fd11604e6c29d020",
+  "https://github.com/zongshuai1/TorchTurbo/blob/e694c629ed5dc16c409031189ca33da3a383d970/src/torchturbo/optimizations/mega_moe/backend.py": "339922f50a434b19ada69ec8a6e47cd26de43ed2ea9315120c35dbc8f9814537",
+  "https://github.com/zongshuai1/TorchTurbo/blob/e694c629ed5dc16c409031189ca33da3a383d970/src/torchturbo/optimizations/moonep/megamoe_provider.py": "3b78ed3fdfd7e6bdf9c925b0dd6afaf085c8d1f2adf82e9a2e632601bf8f0bdc"
+}
